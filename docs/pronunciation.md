@@ -65,7 +65,7 @@ aloud. A word is only treated as English when its spelling could be English
 
 ### IT and security terms
 
-2440 readings for the words of security alerts and IT tickets: products, abbreviations,
+2445 readings for the words of security alerts and IT tickets: products, abbreviations,
 system and process names, attack tools and threat groups, and the English terms Turkish
 SOC and IT teams keep. Two common readings are noted in the pull request that added them;
 the other one can be set through `Hints::lexicon`.
@@ -76,14 +76,14 @@ the other one can be set through `Hints::lexicon`.
 |---|---|
 | able | eybıl |
 | abuseipdb | abyus ay pi di bi |
-| accellion | aksilyın |
+| accellion | akselyon |
 | acrobat | akrobat |
 | acronis | akronis |
 | active | aktiv |
 | activemq | aktiv em kyu |
 | activesync | aktiv sink |
 | acunetix | akunetiks |
-| adminer | edmaynır |
+| adminer | adminır |
 | adobe | adobi |
 | advisor | advayzır |
 | airflow | er flo |
@@ -100,7 +100,6 @@ the other one can be set through `Hints::lexicon`.
 | analytics | analitiks |
 | analyzer | analayzır |
 | anchore | enkor |
-| android | androyd |
 | ansible | ansibıl |
 | anthropic | antropik |
 | anyconnect | eni konekt |
@@ -121,10 +120,10 @@ the other one can be set through `Hints::lexicon`.
 | artifactory | artifaktori |
 | arubaos | aruba o es |
 | assistant | asistınt |
-| athena | atina |
+| athena | atena |
 | atlassian | atlasiyan |
 | auditbeat | odit bit |
-| auth0 | ot sıfır |
+| auth0 | ot ziro |
 | authenticator | otentikeytır |
 | authentik | otentik |
 | autodiscover | oto diskavır |
@@ -148,7 +147,7 @@ the other one can be set through `Hints::lexicon`.
 | blazeds | bleyz di es |
 | bluecoat | blu kot |
 | bluejeans | blu cinz |
-| bluetooth | blutus |
+| bluetooth | blutut |
 | boot | but |
 | bootstrap | but strep |
 | bosch | boş |
@@ -173,7 +172,7 @@ the other one can be set through `Hints::lexicon`.
 | ccleaner | si klinır |
 | censys | sensis |
 | center | sentır |
-| centos | sent o es |
+| centos | sentos |
 | central | sentral |
 | centreon | sentreon |
 | centrify | sentrifay |
@@ -181,7 +180,7 @@ the other one can be set through `Hints::lexicon`.
 | certbot | sört bot |
 | cfengine | si ef encin |
 | chat | çet |
-| chatgpt | çat ci pi ti |
+| chatgpt | çet ci pi ti |
 | checkmarx | çek marks |
 | checkmk | çek em key |
 | checkpoint | çekpoynt |
@@ -244,7 +243,7 @@ the other one can be set through `Hints::lexicon`.
 | couchbase | kauç beys |
 | couchdb | kauç di bi |
 | courier | kuriyır |
-| coverity | kovirity |
+| coverity | koveriti |
 | cpanel | si panel |
 | craft | kraft |
 | crashplan | kreş plan |
@@ -273,7 +272,7 @@ the other one can be set through `Hints::lexicon`.
 | datadog | deyta dog |
 | datagrip | deyta grip |
 | db2 | di bi iki |
-| dbeaver | di bi vivır |
+| dbeaver | di bivır |
 | debian | debiyan |
 | deep | dip |
 | defend | difend |
@@ -295,7 +294,6 @@ the other one can be set through `Hints::lexicon`.
 | door | dor |
 | dotnetnuke | dat net nuk |
 | dovecot | davkot |
-| dr | doktor |
 | draytek | dreytek |
 | dropbear | drop ber |
 | dropbox | drop boks |
@@ -366,7 +364,7 @@ the other one can be set through `Hints::lexicon`.
 | forticlient | forti klayent |
 | forticloud | forti klaud |
 | fortiddos | forti di dos |
-| fortideceptor | forti disepdır |
+| fortideceptor | forti diseptır |
 | fortiedr | forti i di ar |
 | fortiems | forti i em es |
 | fortify | fortifay |
@@ -376,11 +374,11 @@ the other one can be set through `Hints::lexicon`.
 | fortilan | forti lan |
 | fortimanager | forti menecır |
 | fortimonitor | forti monitır |
-| fortinac | forti en ey si |
+| fortinac | forti nak |
 | fortindr | forti en di ar |
 | fortinet | forti net |
 | fortios | forti o es |
-| fortipam | forti pi ey em |
+| fortipam | forti pam |
 | fortisandbox | forti sendboks |
 | fortisase | forti sasi |
 | fortiswitchos | forti sviç o es |
@@ -405,8 +403,8 @@ the other one can be set through `Hints::lexicon`.
 | gaia | gaya |
 | genetec | cenetek |
 | gentoo | centu |
-| geoserver | ceo sörvır |
-| geotrust | ceo trast |
+| geoserver | ciyo sörvır |
+| geotrust | ciyo trast |
 | ghostscript | gost skript |
 | gigabyte | gigabayt |
 | gitea | git i |
@@ -464,7 +462,7 @@ the other one can be set through `Hints::lexicon`.
 | identity | aydentiti |
 | idrac | ay drak |
 | illustrator | ilüstreytır |
-| imac | ay mak |
+| imac | ay mek |
 | imagemagick | imic mecik |
 | incapsula | inkapsula |
 | influxdb | influks di bi |
@@ -487,10 +485,10 @@ the other one can be set through `Hints::lexicon`.
 | ixia | iksiya |
 | jabber | ceybır |
 | jaeger | yeygır |
-| jasperreports | caspır ripots |
+| jasperreports | caspır riports |
 | jboss | cey bos |
 | jenkins | cenkins |
-| jetbrains | cet beyns |
+| jetbrains | cet breyns |
 | jetty | ceti |
 | jfrog | cey frog |
 | joe | co |
@@ -539,8 +537,8 @@ the other one can be set through `Hints::lexicon`.
 | lucent | lusent |
 | m365 | em üç yüz altmış beş |
 | macie | meysi |
-| macintosh | makintoş |
-| macos | mak o es |
+| macintosh | mekintoş |
+| macos | mek o es |
 | macrium | makrium |
 | magento | macento |
 | mailassure | meyl aşur |
@@ -567,10 +565,10 @@ the other one can be set through `Hints::lexicon`.
 | metabase | meta beys |
 | metricbeat | metrik bit |
 | micro | maykro |
-| microstrategy | mayko stratıci |
+| microstrategy | maykro stratıci |
 | mimecast | maym kast |
 | minecraft | mayn kraft |
-| minio | min ay o |
+| minio | minio |
 | mitsubishi | mitsubişi |
 | mlflow | em el flo |
 | mobile | mobayl |
@@ -682,10 +680,10 @@ the other one can be set through `Hints::lexicon`.
 | perdition | pördişın |
 | perplexity | pörpleksiti |
 | pfsense | pi ef sens |
-| pgadmin | pi ci edmin |
+| pgadmin | pi ci admin |
 | philips | filips |
 | photoshop | foto şop |
-| phpmyadmin | pi eyç pi may edmin |
+| phpmyadmin | pi eyç pi may admin |
 | picus | pikus |
 | pingfederate | ping federeyt |
 | pingid | ping ay di |
@@ -721,7 +719,7 @@ the other one can be set through `Hints::lexicon`.
 | pure | pyur |
 | purview | pörvyu |
 | putty | pati |
-| pwned | pound |
+| pwned | pond |
 | pypi | pay pi ay |
 | qbittorrent | kyu bit torent |
 | qlik | klik |
@@ -801,7 +799,7 @@ the other one can be set through `Hints::lexicon`.
 | skype | skayp |
 | slackware | slek ver |
 | smartsheet | smart şit |
-| smoothwall | smuth vol |
+| smoothwall | smut vol |
 | snapchat | snep çet |
 | snare | sner |
 | snowball | sno bol |
@@ -845,7 +843,7 @@ the other one can be set through `Hints::lexicon`.
 | surfshark | sörf şark |
 | suricata | surikata |
 | swimlane | svim leyn |
-| sybase | seybeys |
+| sybase | saybeys |
 | symantec | simantek |
 | symfony | simfoni |
 | synacor | sinakor |
@@ -891,7 +889,7 @@ the other one can be set through `Hints::lexicon`.
 | tvos | ti vi o es |
 | twilio | tuvilyo |
 | twistlock | tvist lok |
-| typo3 | tipo üç |
+| typo3 | taypo üç |
 | ubiquiti | ubikiti |
 | ultrasurf | ultra sörf |
 | ultravnc | ultra vi en si |
@@ -949,9 +947,9 @@ the other one can be set through `Hints::lexicon`.
 | wolf | volf |
 | woocommerce | vu komörs |
 | word | vord |
-| wordfence | vörd fens |
+| wordfence | vord fens |
 | wordpad | vord ped |
-| wordpress | vörd pres |
+| wordpress | vord pres |
 | workday | vörk dey |
 | workdocs | vörk doks |
 | workers | vörkırs |
@@ -991,17 +989,17 @@ the other one can be set through `Hints::lexicon`.
 | apis | ey pi ay ler |
 | base64 | beys altmış dört |
 | bind | baynd |
-| bps | bayt per saniye |
+| bps | bit bölü saniye |
 | c2 | si tu |
 | cves | si vi i ler |
 | ddos | di dos |
 | dhcpv6 | di eyç si pi vi altı |
 | doh | di o eyç |
 | fido2 | fido iki |
-| gb/s | gigabayt per saniye |
-| gbit/s | gigabit per saniye |
-| gbps | gigabit per saniye |
-| geoip | ci o ay pi |
+| gb/s | gigabayt bölü saniye |
+| gbit/s | gigabit bölü saniye |
+| gbps | gigabit bölü saniye |
+| geoip | ciyo ay pi |
 | ghz | gigahertz |
 | gib | gigabayt |
 | grpc | ci ar pi si |
@@ -1020,7 +1018,7 @@ the other one can be set through `Hints::lexicon`.
 | ipv6 | ay pi vi altı |
 | iscsi | ay eskazi |
 | iso/iec | iso ay i si |
-| kbps | kilobit per saniye |
+| kbps | kilobit bölü saniye |
 | khz | kilohertz |
 | kib | kilobayt |
 | kva | kilovolt amper |
@@ -1032,9 +1030,9 @@ the other one can be set through `Hints::lexicon`.
 | l3 | el üç |
 | l4 | el dört |
 | l7 | el yedi |
-| mb/s | megabayt per saniye |
-| mbit/s | megabit per saniye |
-| mbps | megabit per saniye |
+| mb/s | megabayt bölü saniye |
+| mbit/s | megabit bölü saniye |
+| mbps | megabit bölü saniye |
 | md5 | em di beş |
 | mdns | em di en es |
 | mhz | megahertz |
@@ -1056,7 +1054,7 @@ the other one can be set through `Hints::lexicon`.
 | poc | pi o si |
 | pop3 | pop üç |
 | pppoe | pi pi pi o i |
-| pps | paket per saniye |
+| pps | paket bölü saniye |
 | qos | kyu o es |
 | raas | ras |
 | rc4 | ar si dört |
@@ -1077,7 +1075,7 @@ the other one can be set through `Hints::lexicon`.
 | sslv2 | es es el vi iki |
 | sslv3 | es es el vi üç |
 | syslog | sislog |
-| tbps | terabit per saniye |
+| tbps | terabit bölü saniye |
 | tib | terabayt |
 | ttps | ti ti pi ler |
 | tubitak | tübitak |
@@ -1097,7 +1095,7 @@ the other one can be set through `Hints::lexicon`.
 | activexobject | aktiv eks obcekt |
 | adduser | ed yuzır |
 | adfind | ad faynd |
-| admins | edmins |
+| admins | admins |
 | advapi32 | ed vey pi ay otuz iki |
 | advfirewall | ed fayrvol |
 | amcache | ey em keş |
@@ -1120,7 +1118,7 @@ the other one can be set through `Hints::lexicon`.
 | bash | baş |
 | bashrc | baş ar si |
 | bcdedit | bi si di edit |
-| bitsadmin | bits edmin |
+| bitsadmin | bits admin |
 | bpf | bi pi ef |
 | btmp | bi ti em pi |
 | busybox | bizi boks |
@@ -1140,7 +1138,7 @@ the other one can be set through `Hints::lexicon`.
 | childitem | çayld aytım |
 | chkdsk | çek disk |
 | chmod | çi mod |
-| chown | çi oun |
+| chown | çi on |
 | chpasswd | çi pasvörd |
 | chroot | çi rut |
 | chsh | çi es eyç |
@@ -1172,7 +1170,7 @@ the other one can be set through `Hints::lexicon`.
 | ctfmon | si ti ef mon |
 | cups | kaps |
 | cupsd | kaps di |
-| curl | kerl |
+| curl | körl |
 | daemon | dimın |
 | dbgcore | di bi ci kor |
 | dbghelp | di bi ci help |
@@ -1182,7 +1180,7 @@ the other one can be set through `Hints::lexicon`.
 | deluser | del yuzır |
 | device | divays |
 | df | di ef |
-| dhclient | di eyç si pi klayınt |
+| dhclient | di eyç klayınt |
 | diskshadow | disk şedo |
 | dism | dizm |
 | dll | di el el |
@@ -1196,7 +1194,7 @@ the other one can be set through `Hints::lexicon`.
 | downloadfile | daunlod fayl |
 | downloadstring | daunlod string |
 | dpkg | di pi key ci |
-| dsquery | di es kuiri |
+| dsquery | di es kveri |
 | du | di yu |
 | dwm | di dabılyu em |
 | ebpf | i bi pi ef |
@@ -1247,7 +1245,7 @@ the other one can be set through `Hints::lexicon`.
 | gzip | ci zip |
 | hexdump | heks damp |
 | history | histori |
-| homebrew | houm bru |
+| homebrew | hom bru |
 | hostnamectl | host neym si ti el |
 | hping3 | eyç ping üç |
 | hta | eyç ti ey |
@@ -1268,10 +1266,10 @@ the other one can be set through `Hints::lexicon`.
 | journald | cörnıl di |
 | jq | cey kyu |
 | jscript | cey skript |
-| keyboard | kiboard |
+| keyboard | kibord |
 | keychain | ki çeyn |
 | keys | kis |
-| known | noun |
+| known | non |
 | krb5 | kerberos beş |
 | krbtgt | key ar bi ti ci ti |
 | ksh | key es eyç |
@@ -1311,7 +1309,7 @@ the other one can be set through `Hints::lexicon`.
 | mkfifo | em key fayfo |
 | mknod | em key nod |
 | mmc | em em si |
-| modprobe | mod proub |
+| modprobe | mod prob |
 | mofcomp | mof komp |
 | mpcmdrun | em pi si em di ran |
 | mpssvc | em pi es es vi si |
@@ -1339,7 +1337,7 @@ the other one can be set through `Hints::lexicon`.
 | nftables | en ef teybıls |
 | nltest | en el test |
 | nmap | en map |
-| nobody | noubadi |
+| nobody | nobadi |
 | nohup | no hap |
 | nopasswd | no pasvörd |
 | npm | en pi em |
@@ -1382,15 +1380,15 @@ the other one can be set through `Hints::lexicon`.
 | publickey | pablik ki |
 | pwd | pi dabılyu di |
 | pwsh | pavır şel |
-| python3 | payton üç |
+| python3 | paytın üç |
 | quser | kyu yuzır |
 | qwinsta | kyu vinsta |
 | regasm | reg ey es em |
-| registry | rejistri |
+| registry | recistri |
 | regsvcs | reg es vi si es |
 | regsvr32 | reg es vi ar otuz iki |
-| remoteregistry | rimot rejistri |
-| repadmin | rep edmin |
+| remoteregistry | rimot recistri |
+| repadmin | rep admin |
 | rhost | ar host |
 | rlogin | ar login |
 | rm | ar em |
@@ -1430,7 +1428,7 @@ the other one can be set through `Hints::lexicon`.
 | sedebugprivilege | si debag privilic |
 | segfault | seg folt |
 | selinux | es i linuks |
-| services | sörvisiz |
+| services | sörvisis |
 | setcap | set kap |
 | setgid | set ci ay di |
 | sethc | set eyç si |
@@ -1464,7 +1462,7 @@ the other one can be set through `Hints::lexicon`.
 | syscall | sis kol |
 | syscheck | sis çek |
 | syscollector | sis kolektır |
-| sysctl | sistem si ti el |
+| sysctl | sis si ti el |
 | sysinternals | sis internıls |
 | syslogd | sislog di |
 | sysmon | sismon |
@@ -1474,7 +1472,7 @@ the other one can be set through `Hints::lexicon`.
 | systemd | sistem di |
 | systeminfo | sistem info |
 | syswow64 | sis vov altmış dört |
-| takeown | teyk oun |
+| takeown | teyk on |
 | taskhostw | task host dabılyu |
 | taskmgr | task menecır |
 | tccd | ti si si di |
@@ -1512,9 +1510,9 @@ the other one can be set through `Hints::lexicon`.
 | virtualalloc | vörçuıl alok |
 | virtualallocex | vörçuıl alok eks |
 | vshadow | vi şedo |
-| vssadmin | vi es es edmin |
+| vssadmin | vi es es admin |
 | w32time | dabılyu otuz iki tayım |
-| wbadmin | dabılyu bi edmin |
+| wbadmin | dabılyu bi admin |
 | webrequest | veb rikvest |
 | werfault | ver folt |
 | wevtutil | vevt yutil |
@@ -1670,7 +1668,7 @@ the other one can be set through `Hints::lexicon`.
 | crocodilus | krokodilus |
 | crouching | krauçing |
 | cyberav3ngers | sayber evencırs |
-| cyclops | saykloks |
+| cyclops | sayklops |
 | daggerfly | dagır flay |
 | darkcomet | dark komet |
 | darkhydrus | dark haydrus |
@@ -1735,11 +1733,11 @@ the other one can be set through `Hints::lexicon`.
 | gingham | gingım |
 | gobuster | go bastır |
 | godpotato | god poteyto |
-| gootloader | gut loudır |
+| gootloader | gut lodır |
 | gophish | go fiş |
 | group | grup |
 | gsecdump | ci sek damp |
-| guloader | gu loudır |
+| guloader | gu lodır |
 | hack | hek |
 | hafnium | hafniyum |
 | halo | heylo |
@@ -1865,7 +1863,7 @@ the other one can be set through `Hints::lexicon`.
 | pwnkit | pon kit |
 | pypykatz | pay pay kats |
 | qakbot | kak bot |
-| qbot | kü bot |
+| qbot | kyu bot |
 | qilin | çilin |
 | quasarrat | kuasar rat |
 | rabbit | rebit |
@@ -1919,7 +1917,7 @@ the other one can be set through `Hints::lexicon`.
 | smbexec | es em bi eksek |
 | smbghost | es em bi gost |
 | smoke | smok |
-| smokeloader | smok loudır |
+| smokeloader | smok lodır |
 | snaffler | sneflır |
 | snake | sneyk |
 | socgholish | sok golış |
@@ -1987,7 +1985,7 @@ the other one can be set through `Hints::lexicon`.
 | wifite | vayfayt |
 | wmiexec | dabılyu em ay eksek |
 | wpscan | dabılyu pi sken |
-| xloader | eks loudır |
+| xloader | eks lodır |
 | xmrig | eks em rig |
 | xorddos | eksor di dos |
 | xworm | eks vörm |
@@ -1996,7 +1994,7 @@ the other one can be set through `Hints::lexicon`.
 | zenmap | zen map |
 | zerologon | ziro logon |
 | zirconium | zirkonyum |
-| zloader | zi loudır |
+| zloader | zi lodır |
 | zmap | zi map |
 | zmeu | zi em i yu |
 
@@ -2006,16 +2004,15 @@ the other one can be set through `Hints::lexicon`.
 |---|---|
 | abuse | abyus |
 | access | ekses |
-| account | ekaunt |
-| accounts | ekaunts |
-| actor | ektır |
-| admin | edmin |
-| advanced | edvenst |
+| account | akaunt |
+| accounts | akaunts |
+| actor | aktör |
+| admin | admin |
+| advanced | edvanst |
 | adversary | edvörseri |
 | agent | eycınt |
 | allowlist | alaulist |
 | amplification | emplifikeyşın |
-| and | end |
 | application | eplikeyşın |
 | arbitrary | arbitreri |
 | attachment | ataçmınt |
@@ -2034,9 +2031,9 @@ the other one can be set through `Hints::lexicon`.
 | benchmark | benç mark |
 | binary | bayneri |
 | bitcoin | bitkoyn |
-| blackhole | bekhol |
-| blacklist | beklist |
-| blacklisted | beklistıd |
+| blackhole | blekhol |
+| blacklist | bleklist |
+| blacklisted | bleklistıd |
 | blockchain | blokçeyn |
 | blocklist | bloklist |
 | blue | blu |
@@ -2048,7 +2045,7 @@ the other one can be set through `Hints::lexicon`.
 | breach | briç |
 | broker | brokır |
 | brute | brut |
-| bucket | bakıt |
+| bucket | baket |
 | buffer | bafır |
 | bug | bag |
 | by | bay |
@@ -2059,7 +2056,7 @@ the other one can be set through `Hints::lexicon`.
 | chain | çeyn |
 | checksum | çeksam |
 | click | klik |
-| clickjacking | klikhayceking |
+| clickjacking | klikceking |
 | client | klayınt |
 | cloud | klaud |
 | cluster | klastır |
@@ -2069,7 +2066,7 @@ the other one can be set through `Hints::lexicon`.
 | combo | kombo |
 | combolist | kombolist |
 | command | komand |
-| compliance | kompliyans |
+| compliance | komplayıns |
 | compromise | kompromayz |
 | compromised | kompromayzd |
 | concept | konsept |
@@ -2083,7 +2080,7 @@ the other one can be set through `Hints::lexicon`.
 | cracking | kreking |
 | crash | kreş |
 | crashed | kreşt |
-| crawler | kravlır |
+| crawler | krolır |
 | create | kriyeyt |
 | credential | kredenşıl |
 | credentials | kredenşıls |
@@ -2103,7 +2100,7 @@ the other one can be set through `Hints::lexicon`.
 | defacement | difeysmınt |
 | default | difolt |
 | defense | difens |
-| defenses | difensız |
+| defenses | difensis |
 | denial | dinayıl |
 | denylist | dinaylist |
 | deploy | diploy |
@@ -2147,10 +2144,9 @@ the other one can be set through `Hints::lexicon`.
 | execution | eksikyuşın |
 | exfiltrate | eksfiltreyt |
 | exfiltrated | eksfiltreytıd |
-| exploitation | eksploteyşın |
+| exploitation | eksployteyşın |
 | external | ekstörnıl |
 | facing | feysing |
-| fail | feyl |
 | failback | feylbek |
 | failover | feylovır |
 | false | fols |
@@ -2165,15 +2161,15 @@ the other one can be set through `Hints::lexicon`.
 | flood | flad |
 | force | fors |
 | forcing | forsing |
-| forensic | forenzik |
-| forensics | forenziks |
+| forensic | forensik |
+| forensics | forensiks |
 | forgery | forcıri |
 | fraud | frod |
 | fuzzing | fazing |
 | golden | goldın |
 | guessing | gesing |
 | hacked | hekt |
-| hacker | heker |
+| hacker | hekır |
 | hacking | heking |
 | hacktivist | hektivist |
 | handshake | hendşeyk |
@@ -2188,7 +2184,7 @@ the other one can be set through `Hints::lexicon`.
 | hijacked | haycekt |
 | hijacking | hayceking |
 | hole | hol |
-| hollowing | haloing |
+| hollowing | holoving |
 | honeynet | haninet |
 | honeypot | hanipot |
 | hook | huk |
@@ -2221,7 +2217,7 @@ the other one can be set through `Hints::lexicon`.
 | jailbreak | ceylbreyk |
 | keepalive | kip elayv |
 | kerberoasting | kerberosting |
-| kernel | körnıl |
+| kernel | kernel |
 | keylogger | kiloger |
 | keylogging | kiloging |
 | kill | kil |
@@ -2236,7 +2232,7 @@ the other one can be set through `Hints::lexicon`.
 | load | lod |
 | loader | lodır |
 | loading | loding |
-| local | lokıl |
+| local | lokal |
 | lockout | lokaut |
 | logout | logaut |
 | loopback | lupbek |
@@ -2319,9 +2315,9 @@ the other one can be set through `Hints::lexicon`.
 | runbook | ranbuk |
 | sandbox | sendboks |
 | sandboxing | sendboksing |
-| scan | skan |
-| scanner | skanır |
-| scanning | skaning |
+| scan | sken |
+| scanner | skenır |
+| scanning | skening |
 | scheduled | skedyuld |
 | scraping | skreyping |
 | scripting | skripting |
@@ -2361,7 +2357,7 @@ the other one can be set through `Hints::lexicon`.
 | subnet | sabnet |
 | supply | sıplay |
 | surface | sörfıs |
-| switch | svitç |
+| switch | sviç |
 | table | teybıl |
 | takedown | teykdaun |
 | takeover | teykovır |
@@ -2387,7 +2383,7 @@ the other one can be set through `Hints::lexicon`.
 | true | tru |
 | trust | trast |
 | tuesday | tuzdey |
-| twin | tuvin |
+| twin | tvin |
 | typosquatting | tayposkvoting |
 | unsecured | ansikyurd |
 | update | apdeyt |
@@ -2403,7 +2399,7 @@ the other one can be set through `Hints::lexicon`.
 | watchdog | voçdog |
 | webshell | vebşel |
 | worker | vörkır |
-| workstation | vörkisteyşın |
+| workstation | vörk steyşın |
 | worm | vörm |
 | zero | ziro |
 
@@ -2419,6 +2415,7 @@ the other one can be set through `Hints::lexicon`.
 | BIOS | bayos |
 | BITS | bits |
 | BOOTP | but pi |
+| CASB | kasbi |
 | CERT | sört |
 | CIDR | sayder |
 | CIFS | sifs |
@@ -2430,16 +2427,20 @@ the other one can be set through `Hints::lexicon`.
 | CSIRT | si sört |
 | DCOM | di kom |
 | DELETE | dilit |
+| DKIM | di kim |
 | DMARC | di mark |
 | DNAT | di nat |
 | DNSSEC | di en es sek |
+| DR | di ar |
 | EICAR | aykar |
 | ENISA | enisa |
+| FAIL | feyl |
 | FIDO | fido |
 | FIN | fin |
 | FIPS | fips |
 | GB | gigabayt |
 | HIPAA | hipa |
+| IDOR | aydor |
 | IPAM | ay pam |
 | ISO | iso |
 | ITIL | aytil |
@@ -2447,12 +2448,13 @@ the other one can be set through `Hints::lexicon`.
 | KB | kilobayt |
 | LDAP | el dap |
 | LDAPS | el dap es |
-| MAC | mak |
+| MAC | mek |
 | MB | megabayt |
 | MIME | mayım |
 | MISP | misp |
 | MITRE | maytır |
 | MSSQL | em es es kü el |
+| NAC | nak |
 | NAXSI | naksi |
 | NGINX | enjin eks |
 | NIC | nik |
@@ -2476,13 +2478,14 @@ the other one can be set through `Hints::lexicon`.
 | RADIUS | radyus |
 | RAID | reyd |
 | RBAC | ar bek |
+| SAML | samıl |
 | SASE | sasi |
 | SBOM | es bom |
 | SCADA | skada |
 | SCSI | eskazi |
 | SDWAN | es di van |
 | SHA | şa |
-| SIEM | sim |
+| SIEM | siem |
 | SIM | sim |
 | SIP | sip |
 | SNAT | es nat |
@@ -2500,7 +2503,7 @@ the other one can be set through `Hints::lexicon`.
 | TIBCO | tibko |
 | TTNET | te te net |
 | VIP | vip |
-| VLAN | vi lan |
+| VLAN | vilan |
 | VXLAN | vi eks lan |
 | WAF | vaf |
 | WAN | van |
@@ -2516,7 +2519,7 @@ KVKK, SGK, SSK, KDV, ÖTV, TBMM, AB, ABD, TL, İK, TC, TCMB, SPK, BDDK, MEB, YÖ
 
 ### Acronyms said as a word
 
-TÜBİTAK, ASELSAN, ROKETSAN, HAVELSAN, KOSGEB, NATO, NASA, IBAN, MERSİS, KOBİ, UNESCO, UNICEF, FIFA, UEFA, OPEC, SWIFT, ARP, DAT, DOS, ESET, GET, LAN, LED, MASAK, NAS, NAT, OVAL, PAM, PEM, POST, PUT, RAM, RAR, RAT, REST, ROM, SAM, SAN, SAP, SATA, USOM, VERBİS
+TÜBİTAK, ASELSAN, ROKETSAN, HAVELSAN, KOSGEB, NATO, NASA, IBAN, MERSİS, KOBİ, UNESCO, UNICEF, FIFA, UEFA, OPEC, SWIFT, ARP, DAT, DOS, ESET, GET, LAN, LED, MASAK, NAS, NAT, OVAL, PAM, PEM, POST, PUT, RAM, RAR, RAT, REST, ROM, SAM, SAN, SAP, SATA, TOR, USOM, VERBİS, YARA
 
 ## English voice (Kokoro-82M)
 
