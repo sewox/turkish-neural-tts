@@ -380,7 +380,7 @@ the other one can be set through `Hints::lexicon`.
 | fortios | forti o es |
 | fortipam | forti pam |
 | fortisandbox | forti sendboks |
-| fortisase | forti sasi |
+| fortisase | forti sase |
 | fortiswitchos | forti sviç o es |
 | fortiwifi | forti vay fay |
 | fortixdr | forti eks di ar |
@@ -2412,11 +2412,11 @@ the other one can be set through `Hints::lexicon`.
 | ALPHV | alfa vi |
 | APISIX | ey pi ay siks |
 | ASCII | aski |
-| BIOS | bayos |
+| BIOS | bios |
 | BITS | bits |
 | BOOTP | but pi |
 | CASB | kasbi |
-| CERT | sört |
+| CERT | sert |
 | CIDR | sayder |
 | CIFS | sifs |
 | CISA | sisa |
@@ -2424,7 +2424,7 @@ the other one can be set through `Hints::lexicon`.
 | CNAME | si neym |
 | COBIT | kobit |
 | CORS | kors |
-| CSIRT | si sört |
+| CSIRT | si sert |
 | DCOM | di kom |
 | DELETE | dilit |
 | DKIM | di kim |
@@ -2443,7 +2443,7 @@ the other one can be set through `Hints::lexicon`.
 | IDOR | aydor |
 | IPAM | ay pam |
 | ISO | iso |
-| ITIL | aytil |
+| ITIL | itil |
 | JSON | ceyson |
 | KB | kilobayt |
 | LDAP | el dap |
@@ -2452,7 +2452,7 @@ the other one can be set through `Hints::lexicon`.
 | MB | megabayt |
 | MIME | mayım |
 | MISP | misp |
-| MITRE | maytır |
+| MITRE | mitre |
 | MSSQL | em es es kü el |
 | NAC | nak |
 | NAXSI | naksi |
@@ -2476,10 +2476,10 @@ the other one can be set through `Hints::lexicon`.
 | QEMU | kyu emyu |
 | QNAP | kyu nap |
 | RADIUS | radyus |
-| RAID | reyd |
+| RAID | raid |
 | RBAC | ar bek |
 | SAML | samıl |
-| SASE | sasi |
+| SASE | sase |
 | SBOM | es bom |
 | SCADA | skada |
 | SCSI | eskazi |
@@ -2489,8 +2489,8 @@ the other one can be set through `Hints::lexicon`.
 | SIM | sim |
 | SIP | sip |
 | SNAT | es nat |
-| SOAP | sop |
-| SOAR | sor |
+| SOAP | soap |
+| SOAR | soar |
 | SOC | sok |
 | SOCKS | soks |
 | SOX | soks |
